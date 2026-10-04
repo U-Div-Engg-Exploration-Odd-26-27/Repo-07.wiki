@@ -96,7 +96,7 @@ Key Specs: 220 x 220 x 250 mm print area, up to 250 mm/s speed, dual synchronize
 * **Project Benefit:** Removes heavy vertical steel lead screws, which reduces moving weight and completely eliminates structural "Z-wobble" layering bands.
 * **Visual Reference:**
  
-<img width="314" height=312" alt="download (2)" src="https://github.com/user-attachments/assets/f83a82db-e0f3-48f3-a891-184e8be0a74f" />
+<img width="217" height="217" alt="download (2)" src="https://github.com/user-attachments/assets/f83a82db-e0f3-48f3-a891-184e8be0a74f" />
 
 ### 3. Modular Filament Runout Sensors
 * **Observation Source:** Retail 3D Printer Showrooms & Automation Labs
@@ -104,7 +104,7 @@ Key Specs: 220 x 220 x 250 mm print area, up to 250 mm/s speed, dual synchronize
 * **Project Benefit:** Plugs directly into standard control board pins to provide an affordable failsafe that pauses prints when material snaps or runs out.
 * **Visual Reference:**
   
-<img width="312" height="312" alt="download (3)" src="https://github.com/user-attachments/assets/47235532-6fd1-48c8-a21b-4bd64cb292d2" />
+<img width="217" height="217" alt="download (3)" src="https://github.com/user-attachments/assets/47235532-6fd1-48c8-a21b-4bd64cb292d2" />
 
 ### 4. Magnetic PEI Spring Steel Build Surfaces
 * **Observation Source:** Industrial Design Hubs & E-Commerce Platforms
@@ -112,7 +112,7 @@ Key Specs: 220 x 220 x 250 mm print area, up to 250 mm/s speed, dual synchronize
 * **Project Benefit:** Provides excellent thermal adhesion while hot, allowing users to flex the plate to pop finished models off cleanly when cool.
 * **Visual Reference:**
   
-<img width="312" height="312" alt="download (4)" src="https://github.com/user-attachments/assets/d6a71fe4-665e-46ab-bc1c-449d5d2c2069" />
+<img width="217" height="217" alt="download (4)" src="https://github.com/user-attachments/assets/d6a71fe4-665e-46ab-bc1c-449d5d2c2069" />
 
 ### 5. 32-Bit Open-Source Silent MCU Mainboards
 * **Observation Source:** Local Electronics Wholesale Markets (SP Road / Component Hubs)
@@ -120,7 +120,7 @@ Key Specs: 220 x 220 x 250 mm print area, up to 250 mm/s speed, dual synchronize
 * **Project Benefit:** Natively runs modern open-source firmware (Marlin/Klipper) while using advanced current filtering to make motor movement completely silent.
 * **Visual Reference:**
   
-<img width="314" height="312" alt="download (5)" src="https://github.com/user-attachments/assets/a7c74dc1-d17a-4d2b-a092-7a0ed88b787e" />
+<img width="217" height="217" alt="download (5)" src="https://github.com/user-attachments/assets/a7c74dc1-d17a-4d2b-a092-7a0ed88b787e" />
 
 
 
