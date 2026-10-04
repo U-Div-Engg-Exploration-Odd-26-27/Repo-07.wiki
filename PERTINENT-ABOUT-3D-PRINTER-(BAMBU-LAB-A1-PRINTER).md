@@ -937,21 +937,21 @@ An FDM 3D printer designed for relatively high-speed printing and automated bed 
 
 ## Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant new products and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images.
 
-# Bambu Lab A1 – automatic calibration
+1.Bambu Lab A1 – automatic calibration
 
 The Bambu Lab A1 uses full-auto calibration for bed leveling, Z-offset, vibration resonance and nozzle pressure. This reduces the need for manual adjustment. 
 �
 Add automatic bed-leveling/calibration to make our printer easier to operate.![alt](url)
 <img width="201" height="250" alt="image" src="https://github.com/user-attachments/assets/99259c65-ce2b-4298-a93c-1dd76af7b69c" />
 
-# AMS Lite – multi-colour printing
+2.AMS Lite – multi-colour printing
 
 The A1 Combo uses an AMS Lite system that allows multiple filament colours to be connected to the printer. �
 
 A future version of our printer could include multiple filament inputs for multi-colour printing.
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/d2c01af1-014f-4ac9-af6d-8f0618fcca3a" />
 
-# Quick-change hotend/nozzle
+3.Quick-change hotend/nozzle
 
 The A1 uses a quick-swap nozzle system, making nozzle replacement and maintenance easier. 
 �
@@ -960,7 +960,7 @@ Bambulab Store
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/64206ce0-bca5-4364-9c76-3c809509212c" />
 
-# 3D-printer laboratory setup
+4.3D-printer laboratory setup
 
 Engineering laboratories use several FDM printers together for prototyping and student projects. Such setups show the importance of compact printers, organized filament storage and easy operation.
 
@@ -968,7 +968,7 @@ Design our printer to be compact, safe, easy to maintain and suitable for labora
 
 <img width="395" height="128" alt="image" src="https://github.com/user-attachments/assets/d1b09ef5-fd27-4d11-9833-d2fbc650e0a9" />
 
-# Local 3D-printing services
+5.Local 3D-printing services
 
 Local businesses such as 3D Printzkart and The 3D Printing Store India provide 3D-printing services in Bengaluru. This shows the practical demand for rapid prototyping and custom parts.
 
