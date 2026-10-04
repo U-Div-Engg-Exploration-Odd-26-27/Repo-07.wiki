@@ -12,19 +12,19 @@ The 3D printer shown in the image is the [Creality Ender 3 V3 SE] a highly popul
 ## LIST OF WEBPAGES RELATED TO 3D PRINTER
  1. Facfox, "How to choose from 6 types of 3D printers
  2. We Must Be Geeks, "Best budget 3D printers for beginners in 2026."
-[3] Instructables, "Mini RepRap 3D printer build
-[4] Instructables, "DIY 3D printer from scratch."
-[5] RepRap Wiki, "Marlin."
-[6] Neural4D, "Types of 3D printing: 7 methods compared (FDM, SLA, SLS guide),"
-[7] 3DPros, "Creality Ender 3 V3 SE."
-[8] Arduino Forum, "3D printer project."
-[9] Prusa Research, "About us."
-[10] Creality, "Ultimate 3D printing beginner's guide."
-[11] ROBU.in, "Creality 3D printers and parts," category listing. 
-[12] All3DP, "The best DIY Arduino 3D printers.
-[13] "RepRap," Wikipedia
-[14] element14 Community, "3D printer drivers/motors," 3D Printing Forum.
-[15] LayerX India, "Creality Ender3 V3 SE 3D printer," product listing
+ 3. Instructables, "Mini RepRap 3D printer build
+ 4. Instructables, "DIY 3D printer from scratch."
+ 5. RepRap Wiki, "Marlin."
+ 6. Neural4D, "Types of 3D printing: 7 methods compared (FDM, SLA, SLS guide),"
+ 7. 3DPros, "Creality Ender 3 V3 SE."
+ 8. Arduino Forum, "3D printer project."
+ 9. Prusa Research, "About us."
+ 10. Creality, "Ultimate 3D printing beginner's guide."
+ 11. ROBU.in, "Creality 3D printers and parts," category listing. 
+ 12. All3DP, "The best DIY Arduino 3D printers.
+ 13. "RepRap," Wikipedia
+ 14. element14 Community, "3D printer drivers/motors," 3D Printing Forum.
+ 15. LayerX India, "Creality Ender3 V3 SE 3D printer," product listing
 
 
 ## WHAT ARE THE COMPONENTS AND SUB-COMPONENTS USED IN THE PRINTER INCLUDING IT'S WORKING PRINCIPLE AND IT'S INTERACTION ASPECT/FUNCTION (3DINNOVATIONS Creality Ender-3 PRINTER)?
