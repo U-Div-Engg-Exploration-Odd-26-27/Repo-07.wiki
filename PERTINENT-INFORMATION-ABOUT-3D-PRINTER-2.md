@@ -10,8 +10,8 @@ Existing solutions for desktop 3D printing primarily encompass commercially avai
 The 3D printer shown in the image is the [Creality Ender 3 V3 SE] a highly popular, modern entry-level FDM (Fused Deposition Modeling) desktop 3D printer. It is an evolution of the classic Ender 3 series, featuring significantly faster speeds and automated calibration out of the box
 
 ## LIST OF WEBPAGES RELATED TO 3D PRINTER
-[1] Facfox, "How to choose from 6 types of 3D printers
-[2] We Must Be Geeks, "Best budget 3D printers for beginners in 2026."
+ 1. Facfox, "How to choose from 6 types of 3D printers
+ 2. We Must Be Geeks, "Best budget 3D printers for beginners in 2026."
 [3] Instructables, "Mini RepRap 3D printer build
 [4] Instructables, "DIY 3D printer from scratch."
 [5] RepRap Wiki, "Marlin."
