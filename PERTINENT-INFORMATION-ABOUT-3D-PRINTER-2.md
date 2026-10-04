@@ -83,7 +83,7 @@ Key Specs: 220 x 220 x 250 mm print area, up to 250 mm/s speed, dual synchronize
 • Key Specs: 250 x 250 x 260 mm print area, up to 600 mm/s maximum print speeds, full automatic matrix bed-leveling, and an anti-clogging nozzle system alert loop.
 
 
-### 
+### Observe in local market, online market, and various labs of the college and in and around your locality to find out relevant new products and ideas which can be helpful for your project. List out at least 5 such observations, for each observation give a brief description with images
 ### 1. Integrated Ceramic Hotends
 * **Observation Source:** Online Maker Markets (Robu.in / Tech Hubs)
 * **Technical Description:** Unifies the ceramic heater cartridge, thermistor sensor, and nozzle tip into a single plugin cartridge unit.
