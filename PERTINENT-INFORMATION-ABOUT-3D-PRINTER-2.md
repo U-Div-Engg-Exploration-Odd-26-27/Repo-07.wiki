@@ -29,30 +29,31 @@ The 3D printer shown in the image is the [Creality Ender 3 V3 SE] a highly popul
 
 ## WHAT ARE THE COMPONENTS AND SUB-COMPONENTS USED IN THE PRINTER INCLUDING IT'S WORKING PRINCIPLE AND IT'S INTERACTION ASPECT/FUNCTION (3DINNOVATIONS Creality Ender-3 PRINTER)?
 
-1. Motion & Structural System
-• Structural Frame: Made of aluminum extrusions. It forms the printer skeleton and acts as tracks for moving parts.
-• Stepper Motors: Brushless NEMA 17 motors. They convert electronic pulses into precise mechanical rotations to move the axes.
-• Belts and Lead Screws: Timing belts (X/Y axes) and a threaded rod (Z axis). They translate motor rotations into horizontal and vertical movements.
-• Limit Switches (Endstops): Microswitches at the end of each axis. They tell the printer it has reached its physical home position.
+### 1. Motion & Structural System
+* **Structural Frame:** Aluminum skeleton tracks for moving parts.
+* **Stepper Motors:** NEMA 17 units converting pulses to axis rotation.
+* **Belts & Screws:** Timing belts (X/Y) and rods (Z) translating motion.
+* **Limit Switches:** Endstop microswitches marking the physical home position.
 
-2. Extrusion & Thermal System (Print Head)
-• Extruder Mechanism: A motor, drive gear, and tension arm. It grips the plastic filament and pushes it down into the heater zone.
-• Hotend Assembly: A heatsink, heater block, and brass nozzle. It receives the solid filament, melts it down, and shapes it into a fine 0.4mm layer.
-• Heater Cartridge & Thermistor: Electrical heating element and temperature sensor. The cartridge melts the plastic, while the thermistor measures heat to keep it steady.
-• Cooling Fans: A heatsink fan and a part-cooling fan. The heatsink fan prevents filament jam, while the part-cooling fan instantly hardens the plastic as it leaves the nozzle.
+### 2. Extrusion & Thermal System
+* **Extruder Mechanism:** Motor and gears gripping/pushing raw plastic wire.
+* **Hotend Assembly:** Heater blocks and nozzles melting/shaping 0.4mm layers.
+* **Heater & Thermistor:** Core element melting plastic with live sensor feedback.
+* **Cooling Fans:** Dual setup preventing jams and instantly hardening layers.
 
-3. Build Platform System
-• Heated Print Bed: An aluminum plate with a built-in heating element. It stays warm to make the plastic stick and prevent the model from warping.
-• Build Surface Sheet: A removable top layer (magnetic or glass). Provides a textured surface for the plastic to stick to during printing.
-• Leveling Springs & Knobs: Four large wheels under the bed. They are turned manually to adjust the height gap between the bed and the nozzle.
+### 3. Build Platform System
+* **Heated Print Bed:** Aluminium plate preventing model corners from warping.
+* **Build Surface Sheet:** Magnetic or glass plate providing high first-layer stick.
+* **Leveling Mechanisms:** Manual knobs adjusting nozzle-to-bed gaps.
 
-4. Power & Control System (The Brain)
-• Motherboard (Control Board): A circuit board with a central processor and motor drivers. It reads G-code files from the SD card and directs all movements and temperatures.
-• Power Supply Unit (PSU): A 24V electrical transformer. It converts main wall power down to safe direct current (DC) for the printer.
-• LCD Screen & Control Knob: The display screen and click wheel interface. It allows users to select print files, preheat the nozzle, and monitor print progress.
+### 4. Power & Control System
+* **Motherboard:** Brain processing digital G-code into electrical actions.
+* **Power Supply:** Transformer converting wall current to safe 24V DC power.
+* **User Interface:** Screen and click knob to load files and track progress.
 
-5. Working Principle (In Brief)
-• Fused Deposition Modeling (FDM): The printer builds objects using additive manufacturing. It pulls solid plastic wire, melts it inside a heated nozzle, and traces digital coordinates (X, Y, Z paths) layer by layer onto the bed until a 3D object is fully built.
+### 5. Working Principle
+* **FDM Technology:** Builds physical parts layer-by-layer by melting and extruding thermoplastic filament along computer-guided X, Y, and Z paths.
+
 
 
 | SI NO | MECHANICAL | ELECTRONICS | MECHANICAL MECHANISM / FUNCTION | ELECTRONIC MECHANISM / FUNCTION |
