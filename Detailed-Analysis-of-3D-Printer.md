@@ -28,4 +28,4 @@
 | Control board | 5-10W |
 | 2 fans | 2-5W |
 | Sensors and endstops | Negligible |
-| Total | 77-105W|
+| Total | 77-105W |
