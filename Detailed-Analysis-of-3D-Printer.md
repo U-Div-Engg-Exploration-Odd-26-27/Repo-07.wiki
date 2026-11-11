@@ -18,3 +18,14 @@
 | Y-axis endstop | 3.3-5V | Negligible |
 | Z-axis endstop | 3.3-5V | Negligible |
 | Power supply losses | Depends on PSU | 5-10% of total electricity consumed |
+
+# Power consumptions of components:
+
+| Component group | Estimated power |
+| :--- | :--- | :--- |
+| 5 stepper motors | 30-50W |
+| Hotend heater | 30-40W |
+| Control board | 5-10W |
+| 2 fans | 2-5W |
+| Sensors and endstops | Negligible |
+| Total | 77-105W|
