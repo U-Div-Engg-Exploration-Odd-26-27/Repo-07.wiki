@@ -22,7 +22,7 @@
 # Power consumptions of components:
 
 | Component group | Estimated power |
-| :--- | :--- | :--- |
+| :--- | :--- | :-- |
 | 5 stepper motors | 30-50W |
 | Hotend heater | 30-40W |
 | Control board | 5-10W |
