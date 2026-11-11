@@ -26,3 +26,7 @@ DONE BY SRUSHTI (ROLL NO :2103)
 #Heated Bed
 <img width="1007" height="752" alt="image" src="https://github.com/user-attachments/assets/16ab062a-c540-4354-a588-1f725f259f7e" />
 done by Tejas hiremath(roll no= 2167)
+
+#Filament Holder
+<img width="782" height="723" alt="image" src="https://github.com/user-attachments/assets/ab7f2103-bd67-4688-b38c-f31b63ff6fdf" />
+done by Sahil Gaibusab Terani(Roll No= 2104)
