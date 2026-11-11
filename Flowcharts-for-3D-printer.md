@@ -3,3 +3,11 @@
 
 # X-axis
 <img width="480" height="727" alt="X-axis flowchart" src="https://github.com/user-attachments/assets/9e477e9f-8a9e-4ab9-ba57-89201062428a" />
+
+# Y AXIS
+<img width="427" height="710" alt="Screenshot 2026-11-11 180829" src="https://github.com/user-attachments/assets/7edc3e56-3015-45ed-9a8c-5dfa57806549" />
+
+
+#Z AXIS
+<img width="438" height="717" alt="Screenshot 2026-11-11 180946" src="https://github.com/user-attachments/assets/8ecccfae-f474-4294-88d3-65989ddb677b" />
+
