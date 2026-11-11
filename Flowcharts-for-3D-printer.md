@@ -12,3 +12,6 @@
 
 # Extruder
 <img width="500" height="500" alt="Screenshot 2026-11-11 120249" src="https://github.com/user-attachments/assets/94cb2a93-8c23-4404-bccc-d7dff5d04e59" />
+ 
+# HEATEDBED
+<img width="492" height="757" alt="Screenshot 2026-11-11 105900" src="https://github.com/user-attachments/assets/276eaf1b-69c9-4457-8e67-050e669cd007" />
