@@ -10,3 +10,5 @@
 # Z AXIS
 <img width="438" height="717" alt="Screenshot 2026-11-11 180946" src="https://github.com/user-attachments/assets/8ecccfae-f474-4294-88d3-65989ddb677b" />
 
+# Extruder
+<img width="870" height="696" alt="Screenshot 2026-11-11 120249" src="https://github.com/user-attachments/assets/94cb2a93-8c23-4404-bccc-d7dff5d04e59" />
