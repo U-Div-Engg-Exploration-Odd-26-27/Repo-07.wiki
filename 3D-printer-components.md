@@ -13,3 +13,12 @@ Done by Kshitiz (Roll no: 2149)
 <img width="436" height="547" alt="image" src="https://github.com/user-attachments/assets/b35a9897-bf9f-4d7a-9c5f-85f6b62b98b6" />
 
 done by Numa (roll no : 2121)
+
+
+#Z AXIS
+<img width="722" height="735" alt="Screenshot 2026-11-11 102028" src="https://github.com/user-attachments/assets/18062099-ff00-4784-a28a-7cd293ff3221" />
+
+#Y AXIS
+<img width="1177" height="626" alt="Screenshot 2026-11-11 102100" src="https://github.com/user-attachments/assets/0d86726d-efe1-4c38-aaa5-7ff0fa005d47"/>
+
+DONE BY SRUSHTI (ROLL NO :2103)
