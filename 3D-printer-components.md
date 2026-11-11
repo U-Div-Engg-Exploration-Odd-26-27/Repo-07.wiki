@@ -22,3 +22,7 @@ done by Numa (roll no : 2121)
 <img width="1177" height="626" alt="Screenshot 2026-11-11 102100" src="https://github.com/user-attachments/assets/0d86726d-efe1-4c38-aaa5-7ff0fa005d47"/>
 
 DONE BY SRUSHTI (ROLL NO :2103)
+
+#Heated Bed
+<img width="1007" height="752" alt="image" src="https://github.com/user-attachments/assets/16ab062a-c540-4354-a588-1f725f259f7e" />
+done by Tejas hiremath(roll no= 2167)
