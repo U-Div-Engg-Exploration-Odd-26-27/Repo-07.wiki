@@ -15,3 +15,6 @@
  
 # HEATEDBED
 <img width="492" height="757" alt="Screenshot 2026-11-11 105900" src="https://github.com/user-attachments/assets/276eaf1b-69c9-4457-8e67-050e669cd007" />
+
+# Filament Holder
+<img width="420" height="740" alt="image" src="https://github.com/user-attachments/assets/dc0e66fb-7b89-4158-9875-20516fdd3dd6" />
