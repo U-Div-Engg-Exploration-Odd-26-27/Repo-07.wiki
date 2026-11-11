@@ -22,3 +22,12 @@
 
 # Power consumption of each component:
 
+| Component group | Estimated power |
+| :--- | :--- |
+| Five stepper motors | 30-50W |
+| Hotend heater | 30-40W |
+| Control Bed | 5-10W |
+| Two fans | 2-5W |
+| Sensors and endstops | Negligible |
+| **Total** | 77-105W |
+
