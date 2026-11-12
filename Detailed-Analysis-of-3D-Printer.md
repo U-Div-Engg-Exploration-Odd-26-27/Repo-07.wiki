@@ -41,5 +41,10 @@
 | Motor operation | Suitable | Suitable with compatible drivers |
 | Printer suitability | Good | Better |
 
+## Our preference:
+ We prefer 24V as it is more time efficient and wastage of resources decrease when compared to 12V. 
+ If the power load is 120W,
+ At 12V, 10A current is required. 
+ whereas at 24V, 5A current is required (i.e Half the current which saves current).
 
 
