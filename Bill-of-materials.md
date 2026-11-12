@@ -29,6 +29,6 @@
 
 | Component | Quantity | Estimated price |
 | :--- | :---: | :--- |
-| PLA+ Filament (1.75mm, 1KG) | 1 | ₹600–750 |
+| PLA+ Filament | 1 | ₹600–750 |
 total cost 6000-7000
 
