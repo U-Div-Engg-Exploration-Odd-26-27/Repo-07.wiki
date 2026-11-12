@@ -31,3 +31,15 @@
 | Sensors and endstops | Negligible |
 | **Total** | 77-105W |
 
+# Electricity consumption options for heated bed:
+
+| Factors | **12V** | **24V** |
+| :--- | :--- | :--- |
+| Current requirement | Higher | Lower |
+| Heating performance | Slower at same resistance | Faster at same resistance |
+| Wiring losses | Higher at same power and wire size | Lower at same power and wire size |
+| Motor operation | Suitable | Suitable with compatible drivers |
+| Printer suitability | Good | Better |
+
+
+
