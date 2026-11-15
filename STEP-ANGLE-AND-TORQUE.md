@@ -33,7 +33,11 @@ R=5.09 mm
      Torque=0.5*5.09
                   =0.254 Ncm
 
-#y Axis.
+multiply factor of safety i.e=1.5
+       Torque=0.254*1.5=0.381 Ncm
+
+
+#Y AXIS
 
 Vollage= 24 volts.
 
@@ -46,6 +50,8 @@ M= 1.5kg
 = 1.5 * 1 * 5.09 * 10 ^ 3
 
 = 0.764Ncm .
+multiply factor of safety i.e=1.5
+       Torque=0.764*1.5=1.146 Ncm
 
 # Extruder
 
@@ -63,3 +69,6 @@ r= 5mm
 Torque =F*r
            =10*5
             =5Ncm
+
+multiply factor of safety i.e=1.5
+       Torque=5*1.5=7.5 Ncm
