@@ -1,1 +1,3 @@
-<img width="1357" height="746" alt="Screenshot 2026-11-12 105050" src="https://github.com/user-attachments/assets/89fecf53-5ed8-4b0b-bbe9-17b3e41ed7d9" />
+
+<img width="3070" height="1945" alt="3d-printer" src="https://github.com/user-attachments/assets/efd1b40d-06f4-4e73-a3bc-d5f87082303e" />
+
