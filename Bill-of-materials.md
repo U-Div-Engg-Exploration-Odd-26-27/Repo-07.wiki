@@ -34,6 +34,7 @@ total cost 6000-7000
 
 ### 5. BOM
 
-<img width="1067" height="230" alt="image" src="https://github.com/user-attachments/assets/3ebe94ec-fcf1-4079-b266-6669abca58ce" />
+<img width="1067" height="210" alt="image" src="https://github.com/user-attachments/assets/1f7449e3-3ee8-482a-beba-46466837b7da" />
+
 
 
