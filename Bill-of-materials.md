@@ -32,3 +32,8 @@
 | PLA+ Filament | 1 | ₹600–750 |
 total cost 6000-7000
 
+### 5. BOM
+
+<img width="1067" height="230" alt="image" src="https://github.com/user-attachments/assets/3ebe94ec-fcf1-4079-b266-6669abca58ce" />
+
+
