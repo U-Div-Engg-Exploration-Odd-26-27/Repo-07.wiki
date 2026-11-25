@@ -11,7 +11,7 @@
 | Component | Quantity | Estimated price |
 | :--- | :---: | :--- |
 | NEMA 17 Stepper Motors | 5  | ₹3,500 |
-| A4988 Stepper Motor Drivers | 5 | ₹500 |
+| A4988 Stepper Motor Drivers | 4 | ₹400 |
 | OMRON Mechanical Limit Switches | 3 | ₹150–200 |
 | MK8 Extruder Drive Feed Kit | 1 | ₹300–500 |
 
