@@ -33,4 +33,5 @@ done by Sahil Gaibusab Terani(Roll No= 2104)
 
 # Assembly
 
-<img width="566" height="642" alt="image" src="https://github.com/user-attachments/assets/80a07982-4273-497f-a69d-9a4d793337f0" />
+<img width="647" height="640" alt="image" src="https://github.com/user-attachments/assets/16af1f14-dbc5-4678-8be0-9e540ceadf67" />
+
