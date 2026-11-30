@@ -3,7 +3,6 @@
 | Component | Quantity | Estimated price |
 | :--- | :---: | :--- |
 | 24V DC Power Adapter | 1 | ₹1000 |
-| LM2596 Buck Converter (12V to 5V) | 1 | ₹90–120 |
 
 
 ### 2. Motion and Extrusion Components
@@ -30,7 +29,7 @@
 | Component | Quantity | Estimated price |
 | :--- | :---: | :--- |
 | PLA+ Filament | 1 | ₹600–750 |
-total cost 5500-6500
+total cost 5400-6380
 
 ### 5. BOM
 
